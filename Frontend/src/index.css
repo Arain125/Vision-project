@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@keyframes tunnel {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(5); opacity: 0; }
+}
+.circle {
+  position: absolute;
+  top: 50%; left: 50%;
+  border: 2px solid cyan;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: tunnel 4s infinite linear;
+}
